@@ -15,3 +15,11 @@ Login via CLI
 ```#bash
 heroku login -i
 ```
+
+## Logs
+
+Ver logs da aplicação
+```#bash
+heroku logs --tail
+```
+
