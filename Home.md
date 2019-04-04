@@ -38,7 +38,7 @@ heroku local web
 
 Executar a aplicação local, sem ambiente heroku
 ```#bash
-java -jar target/dependency/webapp-runner.jar target/*.war
+java -jar target/endorsed/webapp-runner.jar target/*.war
 ```
 
 
