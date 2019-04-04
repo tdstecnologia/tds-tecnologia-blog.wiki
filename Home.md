@@ -25,3 +25,9 @@ Ver logs da aplicação
 heroku logs --tail
 ```
 
+## Executar aplicação local
+
+Para executar a aplicação local, dentro da pasta onde o projeto está compilado executamos:
+```#bash
+heroku local
+```
