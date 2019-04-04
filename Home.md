@@ -63,4 +63,12 @@ heroku war:deploy target/<nome_arquivo_war>.war --app <heroku-app-nome>
 ```
 
 
+## Banco de Dados
+
+Obter informação do banco de dados
+```#bash
+heroku pg:info --app nome-do-app
+```
+
+
 
