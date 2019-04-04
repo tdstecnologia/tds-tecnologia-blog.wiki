@@ -35,3 +35,23 @@ ou
 ```#bash
 heroku local web
 ```
+
+## Instalação de Plugins
+
+Plugin para executar a aplicações java no ambiente local
+```#bash
+heroku plugins:install java
+```
+
+Plugin para publicação do arquivo .war
+```#bash
+install heroku-cli-deploy
+```
+
+Publicando o arquivo **.war** 
+```#bash
+heroku war:deploy target/<nome_arquivo_war>.war --app <heroku-app-nome>
+```
+
+
+
