@@ -25,6 +25,12 @@ Ver logs da aplicação
 heroku logs --tail
 ```
 
+Selecionar quantidades de linhas de log
+```#bash
+heroku logs -n 200
+```
+
+
 ## Executar aplicação local
 
 Para executar a aplicação local, dentro da pasta onde o projeto está compilado executamos:
