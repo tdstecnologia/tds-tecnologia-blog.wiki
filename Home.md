@@ -64,6 +64,11 @@ heroku war:deploy target/<nome_arquivo_war>.war --app <heroku-app-nome>
 
 
 ## Banco de Dados
+Criar banco de dados para a aplicação
+```#bash
+heroku addons:create heroku-postgresql:hobby-dev --app nome-do-app
+```
+
 
 Obter informação do banco de dados
 ```#bash
