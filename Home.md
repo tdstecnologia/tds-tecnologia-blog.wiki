@@ -31,3 +31,7 @@ Para executar a aplicação local, dentro da pasta onde o projeto está compilad
 ```#bash
 heroku local
 ```
+ou
+```#bash
+heroku local web
+```
