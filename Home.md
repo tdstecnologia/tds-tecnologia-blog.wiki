@@ -55,6 +55,8 @@ Plugin para publicação do arquivo .war
 install heroku-cli-deploy
 ```
 
+## Publicação
+
 Publicando o arquivo **.war** 
 ```#bash
 heroku war:deploy target/<nome_arquivo_war>.war --app <heroku-app-nome>
