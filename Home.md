@@ -36,6 +36,13 @@ ou
 heroku local web
 ```
 
+Executar a aplicação local, sem ambiente heroku
+```#bash
+java -jar target/dependency/webapp-runner.jar target/*.war
+```
+
+
+
 ## Instalação de Plugins
 
 Plugin para executar a aplicações java no ambiente local
