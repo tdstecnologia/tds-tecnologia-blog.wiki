@@ -30,6 +30,11 @@ Selecionar quantidades de linhas de log
 heroku logs -n 200
 ```
 
+## Informações da aplicação
+
+```#bash
+heroku apps:info -a tds-tecnologia-blog
+```
 
 ## Executar aplicação local
 
