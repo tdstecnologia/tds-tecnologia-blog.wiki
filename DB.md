@@ -19,7 +19,10 @@ CREATE TABLE public.tb01_post (
 );
 ```
 
-
+Sequence da tabela **tb01_post**
+``` #SQL
+CREATE SEQUENCE public.seq_tb01_post
+```
 Script da tabela **tb02_usuario**
 
 ``` #SQL
