@@ -7,10 +7,10 @@
 ## Bugs
 
 ### Bugs na Release
-Correção de erros encontrados na branch release(ambiente de homologação)
+Correção de erros encontrados na branch **release**(ambiente de homologação)
 
 ### Bugs na master
-Correção de erros encontrados na branch master(ambiente de produção)
+Correção de erros encontrados na branch **master**(ambiente de produção)
 
 ## Produção
 Publicação no ambiente de Produção
