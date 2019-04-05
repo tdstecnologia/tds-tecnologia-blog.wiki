@@ -55,16 +55,8 @@ Junte a branch **release-x.x.x** com a **develop** e envie pro repositório
 git checkout develop
 git merge --no-ff release-x.x.x
 git push origin develop
+
 ```
-
-
-## Bugs
-
-### Bugs na Release
-Correção de erros encontrados na branch **release**(ambiente de homologação)
-
-### Bugs na master
-Correção de erros encontrados na branch **master**(ambiente de produção)
 
 ## Produção
 Publicação no ambiente de Produção
@@ -83,3 +75,49 @@ Faça a atualização da branch **master **no repositório
 ```#bash
 git push origin master
 ```
+
+
+## Bugs
+
+
+### Bugs na master - **Hotfix**
+Correção de erros encontrados na branch **master**(ambiente de produção)
+
+Atualize a branch **master**
+```#bash
+git checkout master
+git pull --rebase
+```
+
+Crie a branch hotfix-id para iniciar a correção
+```#bash
+git checkout -b hotfix-id master
+```
+
+Após concluir a correção junte o hotfix com a master
+```#bash
+git merge --no-ff hotfix-id
+git push origin master
+```
+
+Atualize a branch develop
+```#bash
+git checkout develop
+git pull --rebase
+```
+
+Junte o hotix na branch develop
+```#bash
+git merge --no-ff hotfix-id
+```
+
+Faça o envio da branch **develop**para o repositório
+```#bash
+git push origin develop
+```
+
+### Bugs na Release
+Correção de erros encontrados na branch **release**(ambiente de homologação)
+
+
+
