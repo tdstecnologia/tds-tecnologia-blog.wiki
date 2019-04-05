@@ -76,6 +76,11 @@ Faça a atualização da branch **master** no repositório
 git push origin master
 ```
 
+Atualize a tag de versionamento
+```#bash
+git tag -a v1.x.x master
+git push --tags
+```
 
 ## Bugs
 
