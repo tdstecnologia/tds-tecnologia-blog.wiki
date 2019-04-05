@@ -11,7 +11,7 @@ git checkout -b feature-id
 Após concluir a tarefa faça o commit seguindo o padrão:
 ```#bash
 git add .
-git commit -m "[feature-id] - Descrição da issue"
+git commit -m "[feature-id] - Título da issue"
 ```
 
 Atualiaze a branch develop
@@ -36,6 +36,27 @@ seja revisado e aprovado.
 
 
 ## Releases
+Gerando release para homologação
+
+Atualiaze a branch develop
+```#bash
+git checkout develop
+git pull --rebase
+```
+
+Crie a branch de homologação e o envio pro repositório
+```#bash
+git checkout -b release-x.x.x develop
+git push origin release-x.x.x
+```
+
+Junte a branch **release-x.x.x** com a **develop**e o envio pro repositório
+```#bash
+git checkout develop
+git merge --no-ff release-x.x.x
+git push origin develop
+```
+
 
 ## Bugs
 
