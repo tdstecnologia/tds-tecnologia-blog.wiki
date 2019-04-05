@@ -112,7 +112,7 @@ git checkout develop
 git pull --rebase
 ```
 
-Junte o hotix na branch develop
+Junte o hotfix na branch develop
 ```#bash
 git merge --no-ff hotfix-id
 ```
@@ -124,6 +124,45 @@ git push origin develop
 
 ### Bugs na Release
 Correção de erros encontrados na branch **release**(ambiente de homologação)
+Correção de erros encontrados na branch **master**(ambiente de produção)
 
+Atualize a branch **master**
+```#bash
+git checkout master
+git pull --rebase
+```
+
+Crie a branch hotfix-id para iniciar a correção
+```#bash
+git checkout -b hotfix-id master
+```
+
+Após concluir a correção faça o commit no seguinte padrão
+```#bash
+git add .
+git commit -m"[hotfix-id] - Título da issue"
+```
+
+Junte o **hotfix** com a **master**
+```#bash
+git merge --no-ff hotfix-id
+git push origin master
+```
+
+Atualize a branch develop
+```#bash
+git checkout develop
+git pull --rebase
+```
+
+Junte o hotfix na branch develop
+```#bash
+git merge --no-ff hotfix-id
+```
+
+Faça o envio da branch **develop**para o repositório
+```#bash
+git push origin develop
+```
 
 
