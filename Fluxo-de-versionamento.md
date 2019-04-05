@@ -94,7 +94,13 @@ Crie a branch hotfix-id para iniciar a correção
 git checkout -b hotfix-id master
 ```
 
-Após concluir a correção junte o hotfix com a master
+Após concluir a correção faça o commit no seguinte padrão
+```#bash
+git add .
+git commit -m"[hotfix-id] - Título da issue"
+```
+
+Junte o **hotfix** com a **master**
 ```#bash
 git merge --no-ff hotfix-id
 git push origin master
