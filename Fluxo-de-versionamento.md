@@ -71,7 +71,7 @@ Junte a branch **master** com a **release**
 ```#bash
 git merge --no-ff release-x.x.x
 ```
-Faça a atualização da branch **master **no repositório
+Faça a atualização da branch **master** no repositório
 ```#bash
 git push origin master
 ```
