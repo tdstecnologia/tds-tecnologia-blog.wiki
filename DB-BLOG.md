@@ -39,3 +39,10 @@ CREATE TABLE public.tb02_usuario (
 	CONSTRAINT tb02_usuario_pk PRIMARY KEY (id)
 );
 ```
+
+## SQL
+
+Deletar tabela
+`drop table nome-da-tabela;`
+
+
