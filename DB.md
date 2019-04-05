@@ -2,6 +2,24 @@
 
 # DDL
 
+Script da tabela **tb01_post**
+
+``` #SQL
+CREATE TABLE public.tb01_post (
+	id int8 NOT NULL,
+	titulo varchar(500) NULL,
+	resumo varchar(500) NULL,
+	texto text NULL,
+	data_criacao timestamp NULL,
+	data_publicacao timestamp NULL,
+	publicado bool NULL,
+	status_post int4 NULL,
+	autor int8 NULL,
+	CONSTRAINT tb01_post_pk PRIMARY KEY (id)
+);
+```
+
+
 Script da tabela **tb02_usuario**
 
 ``` #SQL
