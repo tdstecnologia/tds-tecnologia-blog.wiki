@@ -38,7 +38,7 @@ seja revisado e aprovado.
 ## Releases
 Gerando release para homologação
 
-Atualiaze a branch develop
+Atualize a branch develop
 ```#bash
 git checkout develop
 git pull --rebase
@@ -68,3 +68,18 @@ Correção de erros encontrados na branch **master**(ambiente de produção)
 
 ## Produção
 Publicação no ambiente de Produção
+
+Atualize a branch **master**
+```#bash
+git checkout master
+git pull --rebase
+```
+
+Junte a branch **master** com a **release**
+```#bash
+git merge --no-ff release-x.x.x
+```
+Faça a atualização da branch **master **no repositório
+```#bash
+git push origin master
+```
