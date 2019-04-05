@@ -76,12 +76,12 @@ heroku addons:create heroku-postgresql:hobby-dev --app nome-do-app
 ```
 
 
-Obter informação do banco de dados
+### Obter informação do banco de dados
 ```#bash
 heroku pg:info --app nome-do-app
 ```
 
-Conectar no BD da aplicação via CMD
+### Conectar no BD da aplicação via CMD
 
 Para realizar essa conexão é necessário adicionar na variável de ambiente **Path** o local de instalação
 da ferramenta psql: 
