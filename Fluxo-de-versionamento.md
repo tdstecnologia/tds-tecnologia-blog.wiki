@@ -44,13 +44,13 @@ git checkout develop
 git pull --rebase
 ```
 
-Crie a branch de homologação e o envio pro repositório
+Crie a branch de homologação e envie pro repositório
 ```#bash
 git checkout -b release-x.x.x develop
 git push origin release-x.x.x
 ```
 
-Junte a branch **release-x.x.x** com a **develop**e o envio pro repositório
+Junte a branch **release-x.x.x** com a **develop** e envie pro repositório
 ```#bash
 git checkout develop
 git merge --no-ff release-x.x.x
