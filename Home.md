@@ -81,5 +81,17 @@ Obter informação do banco de dados
 heroku pg:info --app nome-do-app
 ```
 
+Conectar no BD da aplicação via CMD
+
+Para realizar essa conexão é necessário adicionar na variável de ambiente **Path** o local de instalação
+da ferramenta psql: 
+
+`C:\Program Files\PostgreSQL\10\bin`
+
+preferencialmente utilize a mesma versão do banco criado no heroku.
+
+```#bash
+heroku pg:psql --app nome-do-app
+```
 
 
