@@ -23,6 +23,12 @@ Sequence da tabela **tb01_post**
 ``` #SQL
 CREATE SEQUENCE public.seq_tb01_post
 ```
+
+Teste sequence
+``` #SQL
+ SELECT nextval('seq_tb01_post');
+```
+
 Script da tabela **tb02_usuario**
 
 ``` #SQL
