@@ -2,7 +2,8 @@
 
 
 ## Erro ao executar a aplicação
-Esse erro ocorre por não tem sido criado nenhum bean gerenciado: nenhuma classe anotada com **@Named**
+Esse erro ocorre por não tem sido criado nenhum bean gerenciado. 
+Nenhuma classe foi anotada com **@Named**
 
 ``` #java
 01:14:13 web.1   |  GRAVE: Exception sending context initialized event to listener instance of class [org.jboss.weld.environment.servlet.Listener]
