@@ -1,10 +1,10 @@
 
-Download e Configuração o servidor Apache TomCat
+## Download e Configuração o servidor Apache TomCat
 
 [Download Apache Tomcat 9.0.17 64 bits Windows.zip](https://www-eu.apache.org/dist/tomcat/tomcat-9/v9.0.17/bin/apache-tomcat-9.0.17-windows-x64.zip)
 
 
-Configuração do usuário
+### Configuração do usuário
 
 Para configurar um usuário no tomcat precisamos adicionar no arquivo ` $TOMCAT_HOME/conf/tomcat-users.xml` o usuário, senha e regras de acesso.
 
