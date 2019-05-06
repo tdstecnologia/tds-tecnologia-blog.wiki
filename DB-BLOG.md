@@ -51,4 +51,7 @@ CREATE TABLE public.tb02_usuario (
 Deletar tabela
 `drop table nome-da-tabela;`
 
+Alterar senha
+`ALTER USER postgres WITH PASSWORD 'nova_senha';`
+
 
