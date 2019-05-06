@@ -50,7 +50,7 @@ CREATE TABLE public.tb02_usuario (
 
 Deletar tabela
 
-`drop table nome-da-tabela;`
+`DROP TABLE nome-da-tabela;`
 
 Alterar senha
 
