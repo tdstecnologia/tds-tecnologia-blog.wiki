@@ -15,3 +15,9 @@ Nenhuma classe foi anotada com **@Named**
 01:14:13 web.1   |      at org.jboss.weld.environment.WeldProvider.getCDI(WeldProvider.java:61)
 01:14:13 web.1   |      at javax.enterprise.inject.spi.CDI.current(CDI.java:60)
 ```
+
+## Mensagem de erro
+Ocorre porque algum componente de input não está dentro de elemento ```<h:form>```
+``` #html
+The button/link/text component needs to have a Form in its ancestry. Please add <h:form>.
+```
